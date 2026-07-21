@@ -1,4 +1,5 @@
-// for...of
+// for...of loop in JavaScript
+
 const rachael = ["rose", "trac", "elizabeth"]    //rachael is the iterable object
 let longestString = ""
 for (let x of rachael) {
@@ -9,9 +10,17 @@ for (let x of rachael) {
 }
 console.log(longestString)
 
-// 8 string items in an array, find the longest string 
+// forOf loop with a string
+for (let p of "from") {
+    console.log(p)
+}
+
+// 8 string items in an array, find the shortest string 
 const Places = ["kampala", "jinja", "mbale", "fortportal", "kira", "masaka", 
     "kawempe", "muyenga"]
+for (t of Places) {
+    console.log(t)
+}
 let shortestWord = Places[0]
 for (let w of Places) {
     if (w.length < shortestWord.length) {
@@ -19,6 +28,32 @@ for (let w of Places) {
     }
 }
 console.log(shortestWord)
+
+// create an array of numbers & use the forOf to add them
+const numbers = [1, 2, 3, 4, -3, 8, 5]
+let currentSum = 0
+for (let r of numbers) {
+    currentSum = currentSum + r
+}
+console.log(currentSum)
+
+// from the same array, get the smallest number
+let smallestNumber = numbers[0]
+for (let q of numbers) {
+    if (q < smallestNumber) {
+        smallestNumber = q
+    }
+}
+console.log(smallestNumber)
+
+// from the same array, get the largest number
+let largestNumber = numbers[0]
+for (let u of numbers) {
+    if (u > largestNumber) {
+        largestNumber = u
+    }
+}
+console.log(largestNumber)
 
 // assignment of 23rd May 2026
 // Instructions

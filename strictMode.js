@@ -1,5 +1,5 @@
 // strict mode, you cannot use a variable before you declare it, i.e,
-// undeclared variables are not automatically global
+// undeclared variables are not automatically global.
 
 "use strict";     // ensures all variables used should be declared first
 

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<link rel="stylesheet" href="domEvents.css">
+<body>
+    <!-- external styling  -->
+
+    <div id = "f"></div> <br>
+    <button>an event is an attribute</button>
+
+    <!-- when you click the button, the div should become blue -->
+    <button onclick="change()">click the button for my div to become orange</button>
+    <!-- <p id ="f">function to cause the change</p> -->
+    <script>
+        function change() {
+            document.getElementById("f").style.backgroundColor = "orange"
+        
+        }
+        
+    </script>
+
+    
+    
+
+</body>
+</html>

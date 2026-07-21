@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration form</title>
+    <link rel="stylesheet" href="domAssignment.css">
+</head>
+
+<body>
+    <h2>Registration Form</h2>
+    <form onsubmit="return fill(event)">
+        <label>User id: </label><input id="Username" type="text" required> <br><br>
+        <label>Password: </label><input id="pswd" type="password" required><br><br>
+        <label>Name: </label><input id="nam" type="text" required><br><br>
+        <label>Address: </label><input id="Address" type="text"><br><br>
+        <label>Country: </label>
+        <select name="(Please select a country)" required id="Country"><br>
+            <option placeholder="disabled">(Please select a country)</option>
+            <option value="">Uganda</option>
+            <option value="">Kenya</option>
+            <option value="">Tanzania</option>
+            <option value="">Rwanda</option>
+            <option value="">Burundi</option>
+
+        </select><br>
+        <br>
+        <label>Zip Code: </label><input id="Zip" type="text" required><br><br>
+        <label>Email: </label><input id="Email" type="email" required><br><br>
+        <label>Sex: </label><input id="sex" name="sex" value="Female" type="radio" required><label>Female</label>
+        <input id="sex" name="sex" value="Male" type="radio" required><label>Male</label><br><br>
+        <label>Language: </label><input id="Language" type="text" required><select>
+            <option value="text"></option>country name
+        </select><br><br>
+        <label>About: </label><input id="About" type="text"><br><br>
+        <button>submit</button>
+    </form>
+
+    <script>
+        function fill(event) {
+            event.preventDefault()
+            let x = document.getElementById("Username").value
+            if (x.length < 5 || x.length > 12) {
+                document.getElementById("Username").value = "the length of your username is unacceptable";
+                document.getElementById("Username").style.color = "red"
+            }
+            else {
+                console.log("correct input")
+            }
+            
+        }
+        fill()
+
+    </script>
+    <!-- console log all data in one object & submit -->
+    <!-- disable the default behaviour to make the form refresh automatically -->
+    <!-- use the event.preventDefault -->
+</body>
+
+</html>

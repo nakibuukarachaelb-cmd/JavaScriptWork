@@ -54,7 +54,7 @@ function myFunction(value, index, array) {
 console.log(first)
 
 //Question: find the index of an item when divided by 4 gives 4
-const listOfNumbers = [5, 10, 15, 20, 16, 30];
+const listOfNumbers = [5, 10, 15, 20, 18, 16, 30];
 let firstDividerOf4 = listOfNumbers.findIndex(myResult);
 
 function myResult(value, index, array) {

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>dom form validation</title>
+</head>
+
+<body>
+    <form onsubmit="return but(event)">
+        <label>Username</label><input id="nam" type="text"> <br><br>
+        <label>Password</label><input id="pswd" type="password"><br><br>
+        <button>submit</button>
+    </form>
+    <script>
+        // accessing what is entered in the input
+        let k = document.getElementById("nam").value
+        // when the button is clicked, tell what is in the input area
+        function but(event) {
+            event.preventDefault()
+            let k = document.getElementById("nam").value
+            console.log(k)
+            let m = document.getElementById("pswd").value
+            console.log(m)
+            // if the length of user name is not more than 2 characters, console.log invalid input
+            if (m.length < 2) {
+                console.log("invalid input")
+            }
+            return false
+        }
+
+        </script>
+</body>
+
+</html>

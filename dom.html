@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- document here means the entire page -->
+</head>
+
+<body>
+    <p id="example"> DOM is document object Model </p>
+    <button>Learning JS DOM</button>
+    <h1 id="JS_HTML"> having JS alongside html </h1>
+    <h2 id ="nature"></h2>
+
+    <button>button1</button>
+    <button>BUTTON2</button>
+    <button>good to know</button>
+    <button>there is more to learn</button>
+    <button>button 3</button>
+    <script>
+        const rachael = document.getElementById("example").innerHTML
+        // .innerHTML gives only the content of the element
+        // stopping at the Id("example") gives the entire element
+        console.log(rachael)
+        const h1 = document.getElementById("JS_HTML").innerHTML
+        console.log(h1)
+
+        // changing the content of h1:
+        const entireElement = document.getElementById("JS_HTML")  // fetches the element
+        entireElement.innerHTML = "learning continues"
+        
+        // create an html element & give it content using JS
+        const myNature = document.getElementById("nature")
+        myNature.innerHTML = "beautiful environment"   // changes the property element
+        
+        const all = document.getElementsByTagName("button")
+        console.log(all)
+        console.log(all[0])
+        console.log(all[0].innerHTML)
+
+        
+        
+                
+    </script>
+</body>
+
+</html>

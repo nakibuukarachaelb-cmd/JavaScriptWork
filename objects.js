@@ -354,6 +354,7 @@ function FruitTrees (type, height) {
 const seeFruits = new FruitTrees ("mango", "3 m")
 console.log(seeFruits.fruitSummary())
 
+// creating an object constructor function that has 
 function Animal (grass, leaves, kraal) {
     this.food = grass
     this.nextNeed = leaves

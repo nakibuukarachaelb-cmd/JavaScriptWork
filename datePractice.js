@@ -34,5 +34,4 @@ function numberOfMonthsPassed () {
     const q = currentMonth - oldMonth
     console.log (q)
 }
-console.log(q)
 numberOfMonthsPassed ("2024-Dec")

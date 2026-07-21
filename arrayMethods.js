@@ -73,3 +73,13 @@ const text = ["worry", "carry", "marry", "clap"]
 // flat map text with ies
 const textFlatMap = text.flatMap((q) => [q + "ing"])      // call back function
 console.log(textFlatMap)
+
+function confirmEnding (str, target) {
+  var last = str.substring(str.length-(target.length));
+  if (last == target ) return true;
+  else return false;
+  }
+
+cut_string = string.split('&')
+new_string = cut_string[0]
+print(new_string)
